@@ -184,8 +184,8 @@ Measured live on an Intel Core i3 / Windows 11 / broadband, against the real API
 **Akash Priyadarshi**  
 Patna, Bihar, India  
 - GitHub: [AkashPriyadarshii](https://github.com/AkashPriyadarshii)  
-- Portfolio: [akashpriyadarshi.vercel.app](https://akashpriyadarshi.vercel.app)  
-- LinkedIn: [akashpriyadarshii](https://linkedin.com/in/akashpriyadarshii)  
+- Portfolio: [akashpriyadarshi.is-a.dev](https://akashpriyadarshi.is-a.dev)  
+- LinkedIn: [akash-priyadarshi-1aa51b37a](https://linkedin.com/in/akash-priyadarshi-1aa51b37a)  
 - Resume: [akashpriyadarshii.github.io/Resume](https://akashpriyadarshii.github.io/Resume/)
 
 <p align="center">
