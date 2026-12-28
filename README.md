@@ -197,7 +197,6 @@ Patna, Bihar, India
 - X / Twitter: [@Akash__ydv001](https://x.com/Akash__ydv001)  
 - Threads: [@akash.priyadarshii](https://www.threads.net/@akash.priyadarshii)  
 - Instagram: [@akash.priyadarshii](https://www.instagram.com/akash.priyadarshii/)  
-- Reddit: [u/akashpriyadarshi](https://reddit.com/user/akashpriyadarshi)
 
 ---
 
